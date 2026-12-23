@@ -1,4 +1,4 @@
-# Coding Rules & Standards for Enigma Machine Randomizer Hub
+# Coding Rules & Standards for RandomizerTools
 
 ## Separation of Concerns
 
